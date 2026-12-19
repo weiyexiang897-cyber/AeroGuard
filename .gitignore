@@ -1,0 +1,13 @@
+.env*
+*.pem
+*.key
+.venv/
+node_modules/
+__pycache__/
+data/raw/
+data/processed/
+checkpoints/
+*.pt
+*.ulg
+*.log
+*.db

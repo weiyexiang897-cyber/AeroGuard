@@ -1,0 +1,2 @@
+{"flight_id":"demo","source":"synthetic","timestamp_us":0,"altitude_m":0,"rssi_dbm":null}
+{"flight_id":"demo","source":"synthetic","timestamp_us":1000000,"altitude_m":1.2,"rssi_dbm":-61}
